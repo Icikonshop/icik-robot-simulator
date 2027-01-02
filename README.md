@@ -1,36 +1,35 @@
 # ICIK Robot Simulator
 
-**Imagine. Simulate. Validate.**
+![Illustration conceptuelle d'un environnement robotique virtuel / Conceptual virtual robotics environment](assets/simulator-hero.png)
 
-An Icikonshop Robotics initiative.
+*Concept artwork; not an implemented product, technical drawing or evidence of hardware capability. / Illustration conceptuelle, non représentative d'un produit réalisé, d'un plan technique ou d'une capacité matérielle vérifiée.*
 
-## Vision / Notre vision
+**Imagine. Simulate. Validate. / Imaginer. Simuler. Valider.**
 
-Develop community simulation environments for testing robotic intelligence, interoperability and virtual prototypes before controlled hardware trials.
+## English
 
-Développer des environnements de simulation communautaires pour expérimenter l'intelligence robotique, les connecteurs et les prototypes virtuels avant les essais physiques contrôlés.
+An early community simulator prototype for deterministic, offline, virtual scenarios. The initial text-based environment models a single fictional point on a 2D grid, boundary and obstacle rejection, terminal stop and an event trace. It is not a physics engine, actual robot controller or evidence of physical safety.
 
-## Planned scope / Périmètre envisagé
+## Français
 
-- Virtual robots, simulated sensors, actuators and environments.
-- Synthetic scenarios for navigation, perception and human-robot interaction.
-- Robot Brain connector testing and reproducible interoperability experiments.
-- Educational simulations and future integration with Robot Builder and Robotics Academy.
-- Evaluation of ROS 2, Gazebo, Webots and other simulation technologies as candidates.
-- Fault injection, permission checks and safety test scenarios.
+Prototype communautaire de simulation virtuelle hors ligne et déterministe. Le premier environnement textuel représente un point fictif sur une grille 2D, le refus des obstacles et limites, l'arrêt terminal et un journal d'événements. Ce n'est ni un moteur physique, ni un contrôleur de robot réel, ni une preuve de sécurité physique.
 
-## Related projects / Projets associés
+## Run / Exécuter
 
-- [ICIK Robot Connectors](https://github.com/Icikonshop/icik-robot-connectors)
-- [ICIK Robot Brain SDK](https://github.com/Icikonshop/icik-robot-brain-sdk)
-- [ICIK Robot Connectors Registry](https://github.com/Icikonshop/icik-robot-connectors-registry)
+Use an isolated Python environment. / Utiliser un environnement Python isolé.
 
-## Get involved / Participer
+```sh
+python -m pip install -r requirements.txt
+python simulator.py examples/obstacle-and-stop.json
+python -m unittest discover -s tests -v
+```
 
-Share simulation ideas, synthetic test scenarios and interoperability requirements through GitHub Issues. Respect third-party licenses and do not submit secrets or personal data.
+Expected final position / Position finale attendue: x=1, y=1, stopped=true. Six event records include boundary rejection, obstacle rejection and ignored movement after stop.
 
-## Safety, status and licensing / Sécurité, statut et licence
+## Planned / Envisagé
 
-Simulation results do not establish physical safety or regulatory compliance. Hardware trials require independent safety review. Early-stage public presentation: no working simulator or certified compatibility is announced. Software licensing remains under review.
+Virtual sensors, more scenarios, visual environments and evaluation of ROS 2/Gazebo/Webots. No adoption of these frameworks or hardware compatibility announced. / Capteurs virtuels, scénarios, environnement visuel et évaluation de ROS 2/Gazebo/Webots. Aucun choix de framework ni compatibilité matérielle annoncé.
 
-© 2026 Icikonshop SASU. All rights reserved.
+[Specifications](https://github.com/Icikonshop/icik-robotics-specifications) · [Components](https://github.com/Icikonshop/icik-robot-components) · [Connectors](https://github.com/Icikonshop/icik-robot-connectors) · [Community](https://github.com/Icikonshop/icik-robotics-community)
+
+[Contribution](CONTRIBUTING.md) · [Licensing / Licences](LICENSING.md) · [Roadmap](ROADMAP.md) · [Security / Sécurité](SECURITY.md)
