@@ -1,5 +1,9 @@
 # ICIK Robot Simulator
 
+![Illustration conceptuelle d'un environnement robotique virtuel / Conceptual virtual robotics environment](assets/simulator-hero.png)
+
+*Concept artwork; not an implemented product, technical drawing or evidence of hardware capability. / Illustration conceptuelle, non représentative d'un produit réalisé, d'un plan technique ou d'une capacité matérielle vérifiée.*
+
 **Imagine. Simulate. Validate. / Imaginer. Simuler. Valider.**
 
 ## English
