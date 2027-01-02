@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "id": "obstacle-and-stop",
+  "mode": "simulation-only",
+  "grid": {"width": 4, "height": 3},
+  "start": {"x": 0, "y": 0},
+  "obstacles": [{"x": 2, "y": 0}],
+  "commands": ["west", "east", "east", "north", "stop", "east"]
+}

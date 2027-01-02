@@ -1,0 +1,3 @@
+# Schema provenance / Origine du schéma
+
+The schema is an exact copy of the proposed machine-readable contract in [ICIK Robotics Specifications at commit c75ca65](https://github.com/Icikonshop/icik-robotics-specifications/blob/c75ca65909400f236f6f213e6343c48646b23aa3/schema/simulation-scenario.schema.json). The fictional example is copied from the same commit. Both are proposed for coordinated review; update the copy only when the upstream revision changes and rerun tests. / Le schéma et l’exemple fictif sont des copies exactes du contrat proposé, à revoir conjointement ; ne mettre à jour qu’avec une nouvelle révision amont et des tests.
